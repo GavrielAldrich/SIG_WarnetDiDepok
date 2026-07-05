@@ -1036,3 +1036,14 @@ body {
   background: var(--border-strong);
   border-radius: 4px;
 }
+
+/* LEAFLET ROUTING */
+.leaflet-routing-container {
+  background: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-md) !important;
+  font-family: var(--font) !important;
+  font-size: 12px !important;
+  border: 1px solid var(--border) !important;
+}

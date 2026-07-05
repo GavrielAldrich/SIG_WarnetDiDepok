@@ -25,6 +25,7 @@ let activeMarkerId = null;
 let depokLayer;
 let isSidebarOpen = false;
 let currentWarnet = null; // <-- tambahan baru
+let routingControl = null;
 
 // Pusat Kota Depok
 const DEPOK_CENTER = [-6.39, 106.82];
@@ -108,17 +109,37 @@ function navigateToWarnet(warnet) {
     return;
   }
 
-  const destination = `${warnet.lat},${warnet.lng}`;
-  let url = `https://www.google.com/maps/dir/?api=1&destination=${destination}&travelmode=driving`;
-
-  // Kalau lokasi user sudah terdeteksi (dari locateUser()), pakai sebagai titik awal.
-  // Kalau belum, Google Maps akan otomatis minta izin lokasi sendiri.
-  if (userMarker) {
-    const userPos = userMarker.getLatLng();
-    url += `&origin=${userPos.lat},${userPos.lng}`;
+  if (!userMarker) {
+    alert(
+      "Lokasi Anda belum terdeteksi. Izinkan akses lokasi terlebih dahulu."
+    );
+    return;
   }
 
-  window.open(url, "_blank");
+  const userPos = userMarker.getLatLng();
+
+  // Hapus rute lama sebelum gambar rute baru
+  if (routingControl) {
+    map.removeControl(routingControl);
+  }
+
+  routingControl = L.Routing.control({
+    waypoints: [
+      L.latLng(userPos.lat, userPos.lng),
+      L.latLng(warnet.lat, warnet.lng),
+    ],
+    routeWhileDragging: false,
+    addWaypoints: false,
+    draggableWaypoints: false,
+    fitSelectedRoutes: true,
+    show: true,
+    createMarker: function () {
+      return null; // <-- tambahan ini yang matiin marker default LRM
+    },
+    lineOptions: {
+      styles: [{ color: "#3b6cf4", weight: 5, opacity: 0.8 }],
+    },
+  }).addTo(map);
 }
 
 document.querySelector(".btn-direction").addEventListener("click", () => {
