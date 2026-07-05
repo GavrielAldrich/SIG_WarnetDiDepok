@@ -1,0 +1,1918 @@
+[
+  {
+    "id": 1,
+    "nama": "Valhalla Gaming Arena",
+    "alamat": "Jl. Sentosa Raya No.47 blok 12A",
+    "kecamatan": "",
+    "kelurahan": "Mekar Jaya",
+    "lat": -6.3892612,
+    "lng": 106.8379879,
+    "jam": "Buka · Tutup Sen pukul 06.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_1.jpg"
+  },
+  {
+    "id": 2,
+    "nama": "Supernova Barracx Ronin",
+    "alamat": "Jl. Akses UI No.94",
+    "kecamatan": "",
+    "kelurahan": "Tugu",
+    "lat": -6.355389,
+    "lng": 106.8542785,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_2.jpg"
+  },
+  {
+    "id": 3,
+    "nama": "Arafah Game Center",
+    "alamat": "Jl. Bahagia Raya No.8e",
+    "kecamatan": "",
+    "kelurahan": "Abadijaya",
+    "lat": -6.4031555,
+    "lng": 106.8500752,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_3.jpg"
+  },
+  {
+    "id": 4,
+    "nama": "Atlantiz Net",
+    "alamat": "Jl. Kemakmuran Raya",
+    "kecamatan": "",
+    "kelurahan": "Sukmajaya",
+    "lat": -6.3975905,
+    "lng": 106.8366016,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_4.jpg"
+  },
+  {
+    "id": 5,
+    "nama": "PARADOX GAME CENTER",
+    "alamat": "Jl. Nusantara Hankam No.13A, RT.8/RW.09",
+    "kecamatan": "",
+    "kelurahan": "Pasir Gunung Selatan",
+    "lat": -6.3534942,
+    "lng": 106.8427948,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_5.jpg"
+  },
+  {
+    "id": 6,
+    "nama": "SMILE NET CILODONG - Internet & Game Center",
+    "alamat": "SAMPING TUKANG ES/ SERVICE AC, Jl. Kemang Raya No.14, RT.06/RW.05",
+    "kecamatan": "",
+    "kelurahan": "Cilodong",
+    "lat": -6.4312964,
+    "lng": 106.8348944,
+    "jam": "Buka · Tutup Sen pukul 06.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_6.jpg"
+  },
+  {
+    "id": 7,
+    "nama": "iBUZZ depok",
+    "alamat": "Jl. Mangga Raya No.209, RT.6/RW.2",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok Jaya",
+    "lat": -6.3966641,
+    "lng": 106.8117588,
+    "jam": "Buka · Tutup pukul 21.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_7.jpg"
+  },
+  {
+    "id": 8,
+    "nama": "The Fast Net Game Center",
+    "alamat": "Jl. Akses UI No.61",
+    "kecamatan": "",
+    "kelurahan": "Pasir Gunung Selatan",
+    "lat": -6.3547054,
+    "lng": 106.8411589,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_8.jpg"
+  },
+  {
+    "id": 9,
+    "nama": "SMILE NET - Internet & Game Center",
+    "alamat": "Seberang WARKOP/ Samping TOKO SNACK, Jalan Masjid Al-Islah RT. 3/5 NO. 6",
+    "kecamatan": "",
+    "kelurahan": "Cisalak",
+    "lat": -6.377471,
+    "lng": 106.8633319,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_9.jpg"
+  },
+  {
+    "id": 10,
+    "nama": "Razer Gaming",
+    "alamat": "Jl. Keadilan Raya No.3",
+    "kecamatan": "",
+    "kelurahan": "Abadijaya",
+    "lat": -6.3853032,
+    "lng": 106.8526055,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_10.jpg"
+  },
+  {
+    "id": 11,
+    "nama": "Triple Nine Internet",
+    "alamat": "Jl. Arif Rahman Hakim No.8A",
+    "kecamatan": "Beji",
+    "kelurahan": "Beji",
+    "lat": -6.3887667,
+    "lng": 106.8157544,
+    "jam": "Buka · Tutup pukul 20.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_11.jpg"
+  },
+  {
+    "id": 12,
+    "nama": "Warnet Cibinong & Depok MBG (Maju Bersama Gamers)",
+    "alamat": "Jl. Pekapuran, RT.05/RW.07",
+    "kecamatan": "Cibinong",
+    "kelurahan": "Pabuaran Mekar",
+    "lat": -6.4466502,
+    "lng": 106.8481036,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_12.jpg"
+  },
+  {
+    "id": 13,
+    "nama": "Lanaya Gaming Pitara",
+    "alamat": "Jl. Pitara No.181-190",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Pancoran Mas",
+    "lat": -6.4082724,
+    "lng": 106.8027366,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Kantor Perusahaan"
+    ],
+    "foto": "images/warnet_13.jpg"
+  },
+  {
+    "id": 14,
+    "nama": "HATTRICK Gaming Cafe (Warnet & Rental PS 4&5)",
+    "alamat": "Ruko Dian Plaza, Jl. Meruyung Raya No.2",
+    "kecamatan": "Limo",
+    "kelurahan": "Meruyung",
+    "lat": -6.3818279,
+    "lng": 106.7695111,
+    "jam": "Buka · Tutup Sen pukul 07.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_14.jpg"
+  },
+  {
+    "id": 15,
+    "nama": "Lotusnet Warnet",
+    "alamat": "Blok S No, Jl. Kedondong No.1, RT.7/RW.12",
+    "kecamatan": "",
+    "kelurahan": "Mekarsari",
+    "lat": -6.3640622,
+    "lng": 106.863399,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_15.jpg"
+  },
+  {
+    "id": 16,
+    "nama": "Ogudz gaming net",
+    "alamat": "Jl. Ciherang Raya No.3, RT.8/RW.019",
+    "kecamatan": "Tapos",
+    "kelurahan": "Kelurahan Sukatani",
+    "lat": -6.3982257,
+    "lng": 106.8890495,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_16.jpg"
+  },
+  {
+    "id": 17,
+    "nama": "Zona Game MasyaNet_20",
+    "alamat": "Rm. Takana 88 Masakan Padang, Jl. Proklamasi Raya Ujung E No.20",
+    "kecamatan": "",
+    "kelurahan": "Abadijaya",
+    "lat": -6.3910235,
+    "lng": 106.853192,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_17.jpg"
+  },
+  {
+    "id": 18,
+    "nama": "Asgard Gaming",
+    "alamat": "Jl. Prof. Lafran Pane, Jl. Rtm Jl. Klp. Dua Raya No.189",
+    "kecamatan": "",
+    "kelurahan": "Tugu",
+    "lat": -6.3617723,
+    "lng": 106.8428807,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_18.jpg"
+  },
+  {
+    "id": 19,
+    "nama": "XNOVA GAMING SPACE",
+    "alamat": "Jl. Margonda Raya No.404",
+    "kecamatan": "Beji",
+    "kelurahan": "Pondok Cina",
+    "lat": -6.3686734,
+    "lng": 106.8342519,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_19.jpg"
+  },
+  {
+    "id": 20,
+    "nama": "Warnet Sandra 1",
+    "alamat": "Jl. Madrasah No.42, RT.01",
+    "kecamatan": "Tapos",
+    "kelurahan": "Kelurahan Sukamaju Baru",
+    "lat": -6.4025578,
+    "lng": 106.875338,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_20.jpg"
+  },
+  {
+    "id": 21,
+    "nama": "Asgard Gaming",
+    "alamat": "Jl. Prof. Lafran Pane, Jl. Rtm Jl. Klp. Dua Raya No.189",
+    "kecamatan": "",
+    "kelurahan": "Tugu",
+    "lat": -6.3617723,
+    "lng": 106.8428807,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_21.jpg"
+  },
+  {
+    "id": 22,
+    "nama": "Warnet Sandra 1",
+    "alamat": "Jl. Madrasah No.42, RT.01",
+    "kecamatan": "Tapos",
+    "kelurahan": "Kelurahan Sukamaju Baru",
+    "lat": -6.4025578,
+    "lng": 106.875338,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_22.jpg"
+  },
+  {
+    "id": 23,
+    "nama": "Lotusnet Warnet",
+    "alamat": "Blok S No, Jl. Kedondong No.1, RT.7/RW.12",
+    "kecamatan": "",
+    "kelurahan": "Mekarsari",
+    "lat": -6.3640622,
+    "lng": 106.863399,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_23.jpg"
+  },
+  {
+    "id": 24,
+    "nama": "SF Tole Iskandar Depok",
+    "alamat": "Jl. Tole Iskandar No.41",
+    "kecamatan": "",
+    "kelurahan": "Abadijaya",
+    "lat": -6.4043536,
+    "lng": 106.8451809,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_24.jpg"
+  },
+  {
+    "id": 25,
+    "nama": "Raydio Game Station",
+    "alamat": "Jl. Keadilan Raya No.24, RT.01/RW.06",
+    "kecamatan": "",
+    "kelurahan": "Abadijaya",
+    "lat": -6.3842339,
+    "lng": 106.8525315,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_25.jpg"
+  },
+  {
+    "id": 26,
+    "nama": "LANAYA GAMING CENTRE",
+    "alamat": "Jalan mangga raya no. 209, Perumnas Depok 1, Kel, Jl. Mangga Raya No.209, RT.6/RW.2",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok Jaya",
+    "lat": -6.396714,
+    "lng": 106.8117334,
+    "jam": "Buka · Tutup Sen pukul 06.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Pusat Hiburan Video Game Arkade"
+    ],
+    "foto": "images/warnet_26.jpg"
+  },
+  {
+    "id": 27,
+    "nama": "OMME PLAYSTATION",
+    "alamat": "Jl. BDB Cilangkap No.38, RT.02/RW.15",
+    "kecamatan": "Tapos",
+    "kelurahan": "Cilangkap",
+    "lat": -6.4372206,
+    "lng": 106.855539,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_27.jpg"
+  },
+  {
+    "id": 28,
+    "nama": "Warnet PhoenixNet Depok",
+    "alamat": "Jl. Dahlia",
+    "kecamatan": "Tapos",
+    "kelurahan": "Kelurahan Sukamaju Baru",
+    "lat": -6.4039586,
+    "lng": 106.8686411,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_28.jpg"
+  },
+  {
+    "id": 29,
+    "nama": "Cybernet",
+    "alamat": "blok timbul no.60 citayam, Jl. Raya Cipayung",
+    "kecamatan": "Cipayung",
+    "kelurahan": "Bojong Pondok Terong",
+    "lat": -6.4386008,
+    "lng": 106.7979255,
+    "jam": "Buka · Tutup pukul 23.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_29.jpg"
+  },
+  {
+    "id": 30,
+    "nama": "Indorep Internet Cafe And Coffee Shop",
+    "alamat": "Jl. Margonda No.386",
+    "kecamatan": "Beji",
+    "kelurahan": "Pondok Cina",
+    "lat": -6.3699995,
+    "lng": 106.8339009,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_30.jpg"
+  },
+  {
+    "id": 31,
+    "nama": "Thepoint",
+    "alamat": "Jl. Proklamasi No.10 Blk 7",
+    "kecamatan": "",
+    "kelurahan": "Mekar Jaya",
+    "lat": -6.3925928,
+    "lng": 106.8403405,
+    "jam": "Tutup · Buka pukul 13.00",
+    "telp": "",
+    "status": "closed",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_31.jpg"
+  },
+  {
+    "id": 32,
+    "nama": "COZ (CYBER ONLINE ZONE) PARUNG",
+    "alamat": "No. 8 Blok F11, Jl. Raya Parung Jl. Bukit Sawangan Indah No.Ruko",
+    "kecamatan": "Bojongsari",
+    "kelurahan": "Duren Mekar",
+    "lat": -6.4159953,
+    "lng": 106.7341922,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_32.jpg"
+  },
+  {
+    "id": 33,
+    "nama": "Naw or never",
+    "alamat": "Jl. Raya Sawangan Depok No.33",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Rangkapan Jaya Baru",
+    "lat": -6.3962632,
+    "lng": 106.7765415,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_33.jpg"
+  },
+  {
+    "id": 34,
+    "nama": "Cherry Net",
+    "alamat": "Unnamed Road",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Pancoran Mas",
+    "lat": -6.4099149,
+    "lng": 106.8145915,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_34.jpg"
+  },
+  {
+    "id": 35,
+    "nama": "DLC",
+    "alamat": "Perum Bukit Cengkeh 1, Jl. Nusantara No.Raya",
+    "kecamatan": "",
+    "kelurahan": "Tugu",
+    "lat": -6.3719596,
+    "lng": 106.8535775,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_35.jpg"
+  },
+  {
+    "id": 36,
+    "nama": "Jaa.corp",
+    "alamat": "Jl. Bojong Raya Merdeka No.5",
+    "kecamatan": "",
+    "kelurahan": "Bakti Jaya",
+    "lat": -6.3855113,
+    "lng": 106.855553,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_36.jpg"
+  },
+  {
+    "id": 37,
+    "nama": "HubbleNet",
+    "alamat": "Jl.Kp.Sawah RT.02/02 No.04 Kelurahan Jatimulya, Kecamatan Cilodong",
+    "kecamatan": "",
+    "kelurahan": "Harapanjaya",
+    "lat": -6.4544118,
+    "lng": 106.8267733,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_37.jpg"
+  },
+  {
+    "id": 38,
+    "nama": "Warnet Sindai",
+    "alamat": "Jl. Nam Nam Raya Blok M",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Mampang",
+    "lat": -6.3845461,
+    "lng": 106.7980229,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_38.jpg"
+  },
+  {
+    "id": 39,
+    "nama": "Warnet levelup",
+    "alamat": "Jl. Garuda 2",
+    "kecamatan": "Sawangan",
+    "kelurahan": "Pasir Putih",
+    "lat": -6.4331311,
+    "lng": 106.7860382,
+    "jam": "Buka · Tutup pukul 23.30",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_39.jpg"
+  },
+  {
+    "id": 40,
+    "nama": "Rental PS/Warnet Iwink",
+    "alamat": "Jl. Banyuasin II No.206",
+    "kecamatan": "",
+    "kelurahan": "Abadijaya",
+    "lat": -6.3879096,
+    "lng": 106.849647,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_40.jpg"
+  },
+  {
+    "id": 41,
+    "nama": "Warnet aRmeeConn",
+    "alamat": "Jl. Damai No.38",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Mampang",
+    "lat": -6.3895835,
+    "lng": 106.7995784,
+    "jam": "Buka sekarang",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_41.jpg"
+  },
+  {
+    "id": 42,
+    "nama": "Warung Gendis",
+    "alamat": "Jalan Pedurenan Depok No.58 RT 004/007, Jl. Pedurenan Depok No.58",
+    "kecamatan": "",
+    "kelurahan": "Curug",
+    "lat": -6.3803469,
+    "lng": 106.8750153,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_42.jpg"
+  },
+  {
+    "id": 43,
+    "nama": "Lanaya Gaming Mampang",
+    "alamat": "Jl. Pramuka Raya",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Mampang",
+    "lat": -6.3854063,
+    "lng": 106.7913476,
+    "jam": "Buka · Tutup Sen pukul 05.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Pusat Hiburan Video Game Arkade"
+    ],
+    "foto": "images/warnet_43.jpg"
+  },
+  {
+    "id": 44,
+    "nama": "Absolute Net",
+    "alamat": "Pertigaan dekat SDN Bedahan 2, Jl. Bedahan Jl. Kelurahan, RT.006/RW.001",
+    "kecamatan": "Cibinong",
+    "kelurahan": "Pondok Rajeg",
+    "lat": -6.4465242,
+    "lng": 106.819275,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_44.jpg"
+  },
+  {
+    "id": 45,
+    "nama": "X-Net Warnet",
+    "alamat": "Kp. Sugutamu No.39 II, RT.06/RW.21",
+    "kecamatan": "",
+    "kelurahan": "Mekar Jaya",
+    "lat": -6.3876093,
+    "lng": 106.8408132,
+    "jam": "Buka · Tutup pukul 21.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_45.jpg"
+  },
+  {
+    "id": 46,
+    "nama": "Simple Net",
+    "alamat": "Wijaya Kusuma 4 No.41",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok Jaya",
+    "lat": -6.38907,
+    "lng": 106.816458,
+    "jam": "Buka · Tutup pukul 20.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Toko Fotokopi"
+    ],
+    "foto": "images/warnet_46.jpg"
+  },
+  {
+    "id": 47,
+    "nama": "Q Net 2",
+    "alamat": "Jl. H. Niman No.142",
+    "kecamatan": "",
+    "kelurahan": "Pabuaran Mekar",
+    "lat": -6.4380332,
+    "lng": 106.8429894,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_47.jpg"
+  },
+  {
+    "id": 48,
+    "nama": "HW Store ( Net - Travel - Courrier )",
+    "alamat": "Jl. H. Nipan No.RT 06/02",
+    "kecamatan": "",
+    "kelurahan": "Cisalak Pasar",
+    "lat": -6.364367,
+    "lng": 106.8579384,
+    "jam": "Buka · Tutup pukul 02.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_48.jpg"
+  },
+  {
+    "id": 49,
+    "nama": "Gusumule Gaming",
+    "alamat": "Jl. Cagar Alam Sel. No.14, RT.04/RW.18",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Pancoran Mas",
+    "lat": -6.4040397,
+    "lng": 106.8110276,
+    "jam": "Buka · Tutup pukul 23.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Penyedia Layanan Internet"
+    ],
+    "foto": "images/warnet_49.jpg"
+  },
+  {
+    "id": 50,
+    "nama": "PARADOX GAME CENTER",
+    "alamat": "Ruko Cinus, Jl. KSR Dadi Kusmayadi No.6A",
+    "kecamatan": "Cibinong",
+    "kelurahan": "Tengah",
+    "lat": -6.4738877,
+    "lng": 106.8301248,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_50.jpg"
+  },
+  {
+    "id": 51,
+    "nama": "Maxim Hermina depok",
+    "alamat": "JR2F+6VG, Jl. Kamboja",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok",
+    "lat": -6.3994465,
+    "lng": 106.8247087,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_51.jpg"
+  },
+  {
+    "id": 52,
+    "nama": "@ZP - NET",
+    "alamat": "Jl. Garuda, RT. 06 / RW. 05, Cilangkap, Tapos",
+    "kecamatan": "Tapos",
+    "kelurahan": "Cilangkap",
+    "lat": -6.4312041,
+    "lng": 106.8627601,
+    "jam": "Buka · Tutup pukul 03.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_52.jpg"
+  },
+  {
+    "id": 53,
+    "nama": "BESTA studio WARNET",
+    "alamat": "jl.cagar alam. gang swadaya raya rt 03 rw 08, Pancoran MAS",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Pancoran Mas",
+    "lat": -6.4018875,
+    "lng": 106.8118863,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_53.jpg"
+  },
+  {
+    "id": 54,
+    "nama": "Warnet Raditya Net",
+    "alamat": "Jl. Bhakti Abri, RT.03/RW.09",
+    "kecamatan": "Tapos",
+    "kelurahan": "Kelurahan Sukamaju Baru",
+    "lat": -6.4088103,
+    "lng": 106.8769991,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_54.jpg"
+  },
+  {
+    "id": 55,
+    "nama": "Base",
+    "alamat": "JRQC+3GJ, Jl. Mandor Basyir I",
+    "kecamatan": "Beji",
+    "kelurahan": "Kukusan",
+    "lat": -6.3622831,
+    "lng": 106.8212509,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_55.jpg"
+  },
+  {
+    "id": 56,
+    "nama": "Vres Net",
+    "alamat": "Jalan Raya 001, Jl. Sukmajaya No.9",
+    "kecamatan": "",
+    "kelurahan": "Sukmajaya",
+    "lat": -6.417804,
+    "lng": 106.841171,
+    "jam": "Buka · Tutup pukul 04.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_56.jpg"
+  },
+  {
+    "id": 57,
+    "nama": "K31 Comp",
+    "alamat": "2, Jl. Gede No.169, RW.8",
+    "kecamatan": "",
+    "kelurahan": "Abadijaya",
+    "lat": -6.394674,
+    "lng": 106.8500814,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_57.jpg"
+  },
+  {
+    "id": 58,
+    "nama": "GAMER ID DEPOK TOWN SQUARE 4 (LAPTOP SPESIALIS)",
+    "alamat": "Depok Town Square, Jl. Margonda Lantai 2 Blok SS 31, No. 1 dan 2",
+    "kecamatan": "Beji",
+    "kelurahan": "Pondok Cina",
+    "lat": -6.372361,
+    "lng": 106.8315557,
+    "jam": "Buka · Tutup pukul 20.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Toko Komputer"
+    ],
+    "foto": "images/warnet_58.jpg"
+  },
+  {
+    "id": 59,
+    "nama": "AmertaNET Tipar",
+    "alamat": "Jl. Radar Auri Blok Damai Gg. Sehat No.17, RT.1/RW.11",
+    "kecamatan": "",
+    "kelurahan": "Mekarsari",
+    "lat": -6.3710506,
+    "lng": 106.8767645,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_59.jpg"
+  },
+  {
+    "id": 60,
+    "nama": "PS Gaming & Cafe Fachri John",
+    "alamat": "Jl. Kresna VI No.80",
+    "kecamatan": "",
+    "kelurahan": "Mekar Jaya",
+    "lat": -6.3917526,
+    "lng": 106.8391909,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_60.jpg"
+  },
+  {
+    "id": 61,
+    "nama": "Warnet Naufal / Pembayaran Listrik",
+    "alamat": "Jl. Kampung Bojong No.59-91",
+    "kecamatan": "",
+    "kelurahan": "Bakti Jaya",
+    "lat": -6.3876246,
+    "lng": 106.855994,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Kantor Perusahaan"
+    ],
+    "foto": "images/warnet_61.jpg"
+  },
+  {
+    "id": 62,
+    "nama": "Arifin Game Station Rental PS",
+    "alamat": "Jalan Setu Pitara No.1 RT.001/007",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Pancoran Mas",
+    "lat": -6.4061863,
+    "lng": 106.8099117,
+    "jam": "Tutup · Buka Sen pukul 09.00",
+    "telp": "",
+    "status": "closed",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_62.jpg"
+  },
+  {
+    "id": 63,
+    "nama": "MADINA. Net",
+    "alamat": "Jl. Mandor Ancol Jl. Pitara, RT.001/RW.007",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Rangkapan Jaya",
+    "lat": -6.4077774,
+    "lng": 106.7976341,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_63.jpg"
+  },
+  {
+    "id": 64,
+    "nama": "Warnet The Sun",
+    "alamat": "HVP2+QXJ",
+    "kecamatan": "",
+    "kelurahan": "Sukamaju",
+    "lat": -6.4130457,
+    "lng": 106.8523814,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Kafe"
+    ],
+    "foto": "images/warnet_64.jpg"
+  },
+  {
+    "id": 65,
+    "nama": "Sunday Internet & Game",
+    "alamat": "HRFP+HVW, Jl. Kemang Raya",
+    "kecamatan": "",
+    "kelurahan": "Cilodong",
+    "lat": -6.4260092,
+    "lng": 106.8371889,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_65.jpg"
+  },
+  {
+    "id": 66,
+    "nama": "Wifi Benetfit Murah Depok",
+    "alamat": "",
+    "kecamatan": "Tapos",
+    "kelurahan": "Kelurahan Sukamaju Baru",
+    "lat": -6.4108361,
+    "lng": 106.8635789,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [],
+    "foto": "images/warnet_66.jpg"
+  },
+  {
+    "id": 67,
+    "nama": "NAMIRA-net",
+    "alamat": "no 23, Jl. Srikandi I No.5",
+    "kecamatan": "",
+    "kelurahan": "Mekar Jaya",
+    "lat": -6.3915559,
+    "lng": 106.841171,
+    "jam": "Buka · Tutup pukul 20.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_67.jpg"
+  },
+  {
+    "id": 68,
+    "nama": "ZUMARO MITRA PHOTO COPY",
+    "alamat": "Jl. Raya Keadilan, RT.2/RW.1",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Rangkapan Jaya",
+    "lat": -6.4084358,
+    "lng": 106.7901176,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_68.jpg"
+  },
+  {
+    "id": 69,
+    "nama": "warnet galaxy",
+    "alamat": "HRPW+CP9, Jl. H. Dimun Raya",
+    "kecamatan": "",
+    "kelurahan": "Sukmajaya",
+    "lat": -6.4139689,
+    "lng": 106.8468438,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_69.jpg"
+  },
+  {
+    "id": 70,
+    "nama": "Adiba net",
+    "alamat": "Jl. H.Rimin No.123, RT.6/RW.1",
+    "kecamatan": "Limo",
+    "kelurahan": "Krukut",
+    "lat": -6.3701407,
+    "lng": 106.7906716,
+    "jam": "Buka · Tutup pukul 21.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_70.jpg"
+  },
+  {
+    "id": 71,
+    "nama": "Happy Gaming",
+    "alamat": "JR79+F77",
+    "kecamatan": "Beji",
+    "kelurahan": "Beji",
+    "lat": -6.3863262,
+    "lng": 106.818177,
+    "jam": "Buka · Tutup pukul 23.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_71.jpg"
+  },
+  {
+    "id": 72,
+    "nama": "Whitesand Gaming Space",
+    "alamat": "Ruko Bumi Agung Residence, Jl. Raya Pasir Putih",
+    "kecamatan": "Sawangan",
+    "kelurahan": "Pasir Putih",
+    "lat": -6.4179104,
+    "lng": 106.7816601,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Toko Penyewaan Video Game"
+    ],
+    "foto": "images/warnet_72.jpg"
+  },
+  {
+    "id": 73,
+    "nama": "ZUMARO MITRA PHOTO COPY",
+    "alamat": "HQJJ+FVJ, Jalan Raya, RW.2",
+    "kecamatan": "Sawangan",
+    "kelurahan": "Pasir Putih",
+    "lat": -6.4187975,
+    "lng": 106.7821279,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_73.jpg"
+  },
+  {
+    "id": 74,
+    "nama": "Warnet FKZ",
+    "alamat": "Gg. Eretan 1 No.75, RT.05/RW.2",
+    "kecamatan": "",
+    "kelurahan": "Tirtajaya",
+    "lat": -6.4078384,
+    "lng": 106.8214628,
+    "jam": "Buka · Tutup pukul 21.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_74.jpg"
+  },
+  {
+    "id": 75,
+    "nama": "Warnet GN / Ervan Cell",
+    "alamat": "jl.rawasari 1 no.19 RT01/05 kel",
+    "kecamatan": "Cipayung",
+    "kelurahan": "Cipayung Jaya",
+    "lat": -6.4348471,
+    "lng": 106.7977822,
+    "jam": "Buka · Tutup pukul 20.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Toko CD"
+    ],
+    "foto": "images/warnet_75.jpg"
+  },
+  {
+    "id": 76,
+    "nama": "Warnet Rejosari",
+    "alamat": "Jl. H. Muin No No.117 RT 01/10",
+    "kecamatan": "",
+    "kelurahan": "Pasir Gunung Selatan",
+    "lat": -6.3586128,
+    "lng": 106.8399811,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Penyedia Layanan Internet"
+    ],
+    "foto": "images/warnet_76.jpg"
+  },
+  {
+    "id": 77,
+    "nama": "Golazo Games Ps3 & Warnet",
+    "alamat": "Jl. Nurul Iman",
+    "kecamatan": "Tapos",
+    "kelurahan": "Kelurahan Sukatani",
+    "lat": -6.3895574,
+    "lng": 106.8816358,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Toko Penyewaan Video Game"
+    ],
+    "foto": "images/warnet_77.jpg"
+  },
+  {
+    "id": 78,
+    "nama": "Gerai Warnet",
+    "alamat": "JR58+23V, Jl. Nusantara Raya",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok Jaya",
+    "lat": -6.3923882,
+    "lng": 106.8151676,
+    "jam": "Buka · Tutup pukul 15.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_78.jpg"
+  },
+  {
+    "id": 79,
+    "nama": "AT-net Internet dan game center",
+    "alamat": "Jl. Abdul Rohim No.RT. 02/06",
+    "kecamatan": "Bojongsari",
+    "kelurahan": "Bojongsari Baru",
+    "lat": -6.3856074,
+    "lng": 106.7408087,
+    "jam": "Buka · Tutup pukul 21.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_79.jpg"
+  },
+  {
+    "id": 80,
+    "nama": "HUWANNUR POTHO COPY CENTRE DAN INTERNET",
+    "alamat": "Jl. Rawakalong No.52, RT.02/RW.09",
+    "kecamatan": "Limo",
+    "kelurahan": "Grogol",
+    "lat": -6.3778529,
+    "lng": 106.7944797,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_80.jpg"
+  },
+  {
+    "id": 81,
+    "nama": "Vres Net",
+    "alamat": "Jalan Raya 001, Jl. Sukmajaya No.9",
+    "kecamatan": "",
+    "kelurahan": "Sukmajaya",
+    "lat": -6.417804,
+    "lng": 106.841171,
+    "jam": "Buka · Tutup pukul 04.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_81.jpg"
+  },
+  {
+    "id": 82,
+    "nama": "olee berkumpul",
+    "alamat": "HRR7+GQ4, Jl. Cagar Alam Selatan I",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Pancoran Mas",
+    "lat": -6.4087432,
+    "lng": 106.8144386,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_82.jpg"
+  },
+  {
+    "id": 83,
+    "nama": "netque",
+    "alamat": "Jl. Siliwangi No.B/5",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok",
+    "lat": -6.4017739,
+    "lng": 106.8291528,
+    "jam": "Segera tutup · 12.17 · Buka Sen pukul 06.16",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": ""
+  },
+  {
+    "id": 84,
+    "nama": "Raka PlayStation",
+    "alamat": "HQWP+826",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Rangkapan Jaya Baru",
+    "lat": -6.4042051,
+    "lng": 106.7850065,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_84.jpg"
+  },
+  {
+    "id": 85,
+    "nama": "Rumah mudyk",
+    "alamat": "JR29+W4X, Dewi Sartika Underpass",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok",
+    "lat": -6.3976409,
+    "lng": 106.8178508,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_85.jpg"
+  },
+  {
+    "id": 86,
+    "nama": "AT-net Internet dan game center",
+    "alamat": "Jl. Abdul Rohim No.RT. 02/06",
+    "kecamatan": "Bojongsari",
+    "kelurahan": "Bojongsari Baru",
+    "lat": -6.3856074,
+    "lng": 106.7408087,
+    "jam": "Buka · Tutup pukul 21.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_86.jpg"
+  },
+  {
+    "id": 87,
+    "nama": "OMME PLAYSTATION",
+    "alamat": "Jl. BDB Cilangkap No.38, RT.02/RW.15",
+    "kecamatan": "Tapos",
+    "kelurahan": "Cilangkap",
+    "lat": -6.4372206,
+    "lng": 106.855539,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_87.jpg"
+  },
+  {
+    "id": 88,
+    "nama": "Habibi",
+    "alamat": "HRWG+C85 Ko onjong desa ragas masigit",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok",
+    "lat": -6.4039955,
+    "lng": 106.8258732,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": ""
+  },
+  {
+    "id": 89,
+    "nama": "Gpstoto Mantap",
+    "alamat": "Gg. Mushola No.5",
+    "kecamatan": "Limo",
+    "kelurahan": "Grogol",
+    "lat": -6.373533,
+    "lng": 106.790366,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_89.jpg"
+  },
+  {
+    "id": 90,
+    "nama": "Warnet Ldo",
+    "alamat": "HQV7+M65, Jl. Bukit Rivaria",
+    "kecamatan": "Sawangan",
+    "kelurahan": "Sawangan Baru",
+    "lat": -6.4058683,
+    "lng": 106.7631046,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_90.jpg"
+  },
+  {
+    "id": 91,
+    "nama": "Warnet Brotherhood Game Centre",
+    "alamat": "Jl. Limo Raya No.18, RT.002/RW.005",
+    "kecamatan": "Limo",
+    "kelurahan": "Limo",
+    "lat": -6.3544843,
+    "lng": 106.7760777,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_91.jpg"
+  },
+  {
+    "id": 92,
+    "nama": "Absolute Net",
+    "alamat": "Pertigaan dekat SDN Bedahan 2, Jl. Bedahan Jl. Kelurahan, RT.006/RW.001",
+    "kecamatan": "Cibinong",
+    "kelurahan": "Pondok Rajeg",
+    "lat": -6.4465242,
+    "lng": 106.819275,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_92.jpg"
+  },
+  {
+    "id": 93,
+    "nama": "Irfan akbar Rental PS & Warnet",
+    "alamat": "Jl. Tirta Kencana 1 No.6, RT.8/RW.10",
+    "kecamatan": "",
+    "kelurahan": "Tirtajaya",
+    "lat": -6.4150678,
+    "lng": 106.8244057,
+    "jam": "Buka · Tutup pukul 23.30",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Toko Penyewaan Video Game"
+    ],
+    "foto": "images/warnet_93.jpg"
+  },
+  {
+    "id": 94,
+    "nama": "Sunday Internet & Game",
+    "alamat": "HRFP+HVW, Jl. Kemang Raya",
+    "kecamatan": "",
+    "kelurahan": "Cilodong",
+    "lat": -6.4260092,
+    "lng": 106.8371889,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_94.jpg"
+  },
+  {
+    "id": 95,
+    "nama": "AirNetMAX - Internet WiFi Hotspot Provider",
+    "alamat": "Jl. H. Amat No.1",
+    "kecamatan": "Beji",
+    "kelurahan": "Kukusan",
+    "lat": -6.3596225,
+    "lng": 106.8190846,
+    "jam": "Tutup · Buka Sen pukul 09.00",
+    "telp": "",
+    "status": "closed",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_95.jpg"
+  },
+  {
+    "id": 96,
+    "nama": "JUHI88",
+    "alamat": "Jl. Rokan III No.206",
+    "kecamatan": "",
+    "kelurahan": "Abadijaya",
+    "lat": -6.3858381,
+    "lng": 106.8512326,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_96.jpg"
+  },
+  {
+    "id": 97,
+    "nama": "Warnet The Sun",
+    "alamat": "HVP2+QXJ",
+    "kecamatan": "",
+    "kelurahan": "Sukamaju",
+    "lat": -6.4130457,
+    "lng": 106.8523814,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Kafe"
+    ],
+    "foto": "images/warnet_97.jpg"
+  },
+  {
+    "id": 98,
+    "nama": "warnet galaxy",
+    "alamat": "HRPW+CP9, Jl. H. Dimun Raya",
+    "kecamatan": "",
+    "kelurahan": "Sukmajaya",
+    "lat": -6.4139689,
+    "lng": 106.8468438,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_98.jpg"
+  },
+  {
+    "id": 99,
+    "nama": "rehan lagi sad",
+    "alamat": "HQRW+66G, Jl. Raya Gardu",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Rangkapan Jaya",
+    "lat": -6.409436,
+    "lng": 106.7955697,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_99.jpg"
+  },
+  {
+    "id": 100,
+    "nama": "Warnet GN / Ervan Cell",
+    "alamat": "jl.rawasari 1 no.19 RT01/05 kel",
+    "kecamatan": "Cipayung",
+    "kelurahan": "Cipayung Jaya",
+    "lat": -6.4348471,
+    "lng": 106.7977822,
+    "jam": "Buka · Tutup pukul 20.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Toko CD"
+    ],
+    "foto": "images/warnet_100.jpg"
+  },
+  {
+    "id": 101,
+    "nama": "'HQQ' warnet+studio foto mini",
+    "alamat": "HRP6+QM3, Jl. Program Raya IV B",
+    "kecamatan": "Cipayung",
+    "kelurahan": "Ratujaya",
+    "lat": -6.4131215,
+    "lng": 106.8116607,
+    "jam": "Buka · Tutup pukul 23.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Kantor Perusahaan"
+    ],
+    "foto": "images/warnet_101.jpg"
+  },
+  {
+    "id": 102,
+    "nama": "depan warnet jds",
+    "alamat": "HRJ7+Q7G, Gg. Kembang Dalam",
+    "kecamatan": "Cipayung",
+    "kelurahan": "Ratujaya",
+    "lat": -6.4180705,
+    "lng": 106.8132148,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": ""
+  },
+  {
+    "id": 103,
+    "nama": "HubbleNet",
+    "alamat": "Jl.Kp.Sawah RT.02/02 No.04 Kelurahan Jatimulya, Kecamatan Cilodong",
+    "kecamatan": "",
+    "kelurahan": "Harapanjaya",
+    "lat": -6.4544118,
+    "lng": 106.8267733,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_103.jpg"
+  },
+  {
+    "id": 104,
+    "nama": "Q Net 2",
+    "alamat": "Jl. H. Niman No.142",
+    "kecamatan": "",
+    "kelurahan": "Pabuaran Mekar",
+    "lat": -6.4380332,
+    "lng": 106.8429894,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_104.jpg"
+  },
+  {
+    "id": 105,
+    "nama": "Joki",
+    "alamat": "HQHV+XMW, Jl.mampang bojong",
+    "kecamatan": "Cipayung",
+    "kelurahan": "Cipayung",
+    "lat": -6.420014,
+    "lng": 106.7942172,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_105.jpg"
+  },
+  {
+    "id": 106,
+    "nama": "Wifi Benetfit Murah Depok",
+    "alamat": "",
+    "kecamatan": "Tapos",
+    "kelurahan": "Kelurahan Sukamaju Baru",
+    "lat": -6.4108361,
+    "lng": 106.8635789,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [],
+    "foto": "images/warnet_106.jpg"
+  },
+  {
+    "id": 107,
+    "nama": "Rental Playstation green stay",
+    "alamat": "Kp.bojong DS .Bojong, RT.03/RW.RE.01",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok",
+    "lat": -6.4039955,
+    "lng": 106.8258732,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_107.jpg"
+  },
+  {
+    "id": 108,
+    "nama": "A playstation",
+    "alamat": "HQVQ+PG3, Jl. Raya Keadilan",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Rangkapan Jaya",
+    "lat": -6.405744,
+    "lng": 106.7887904,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_108.jpg"
+  },
+  {
+    "id": 109,
+    "nama": "Ridwan Fotocopy Digital Printing jln. Akses UI depok.",
+    "alamat": "Jl. Akses UI No.26C, RT.3/RW.9",
+    "kecamatan": "",
+    "kelurahan": "Pasir Gunung Selatan",
+    "lat": -6.3550534,
+    "lng": 106.8417454,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Toko Fotokopi"
+    ],
+    "foto": "images/warnet_109.jpg"
+  },
+  {
+    "id": 110,
+    "nama": "Bagi Kopi Margonda Raya",
+    "alamat": "Rp 25–50 rb",
+    "kecamatan": "Pancoran Mas",
+    "kelurahan": "Depok",
+    "lat": -6.3985467,
+    "lng": 106.8196279,
+    "jam": "Buka · Tutup pukul 00.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "4,7(1.505)"
+    ],
+    "foto": "images/warnet_110.jpg"
+  },
+  {
+    "id": 111,
+    "nama": "Warnet Dragonnest",
+    "alamat": "Komplek Taman Manggis Indah, Jl. Tole Iskandar No.17 blok L",
+    "kecamatan": "",
+    "kelurahan": "Sukamaju",
+    "lat": -6.4085788,
+    "lng": 106.8546925,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_111.jpg"
+  },
+  {
+    "id": 112,
+    "nama": "Home H.BAESUKI FAMILY",
+    "alamat": "Jl. Kamboja No.15",
+    "kecamatan": "",
+    "kelurahan": "Pasir Gunung Selatan",
+    "lat": -6.3479202,
+    "lng": 106.8527041,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_112.jpg"
+  },
+  {
+    "id": 113,
+    "nama": "PARADOX GAME CENTER",
+    "alamat": "Ruko Cinus, Jl. KSR Dadi Kusmayadi No.6A",
+    "kecamatan": "Cibinong",
+    "kelurahan": "Tengah",
+    "lat": -6.4738877,
+    "lng": 106.8301248,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_113.jpg"
+  },
+  {
+    "id": 114,
+    "nama": "SNAPY digital printing & fotocopy depok - margonda raya",
+    "alamat": "Apartemen &, Margonda Residence, Jl. Margonda No.Kav.462-465",
+    "kecamatan": "Beji",
+    "kelurahan": "Pondok Cina",
+    "lat": -6.363912,
+    "lng": 106.8340637,
+    "jam": "Buka · Tutup pukul 22.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Layanan cetak digital"
+    ],
+    "foto": "images/warnet_114.jpg"
+  },
+  {
+    "id": 115,
+    "nama": "Studio Mini Nurina",
+    "alamat": "Jl. H. Rimin RT.06/01 No.120E",
+    "kecamatan": "Limo",
+    "kelurahan": "Krukut",
+    "lat": -6.3707487,
+    "lng": 106.7898757,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Pusat kebugaran"
+    ],
+    "foto": "images/warnet_115.jpg"
+  },
+  {
+    "id": 116,
+    "nama": "Warnet FAFA AKSARA Murah 2000an per jam",
+    "alamat": "Jl. Kemang No.16, RT.:03/RW.06",
+    "kecamatan": "Sawangan",
+    "kelurahan": "Pasir Putih",
+    "lat": -6.431017,
+    "lng": 106.7829704,
+    "jam": "",
+    "telp": "",
+    "status": "",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_116.jpg"
+  },
+  {
+    "id": 117,
+    "nama": "Warnet KALILA",
+    "alamat": "Jl. H. Icang Blok, Gg. H. Midin No.7, RT.8/RW.3",
+    "kecamatan": "",
+    "kelurahan": "Tugu",
+    "lat": -6.3589933,
+    "lng": 106.8562778,
+    "jam": "Tutup · Buka Sen pukul 08.00",
+    "telp": "",
+    "status": "closed",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_117.jpg"
+  },
+  {
+    "id": 118,
+    "nama": "Delima Photo Copy",
+    "alamat": "JV62+2QW, Jl. Keadilan Raya",
+    "kecamatan": "",
+    "kelurahan": "Abadijaya",
+    "lat": -6.3898816,
+    "lng": 106.8519633,
+    "jam": "Buka · Tutup pukul 17.00",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Toko Fotokopi"
+    ],
+    "foto": "images/warnet_118.jpg"
+  },
+  {
+    "id": 119,
+    "nama": "Warnet Golden",
+    "alamat": "Jl. Bukit Cengkeh Bar. No.1",
+    "kecamatan": "",
+    "kelurahan": "Tugu",
+    "lat": -6.3630627,
+    "lng": 106.8544976,
+    "jam": "Buka sekarang",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Penyedia Layanan Internet"
+    ],
+    "foto": "images/warnet_119.jpg"
+  },
+  {
+    "id": 120,
+    "nama": "Byebeli Experience - Cipete | PS5 | PC Gaming | Racing simulator | Nintendo Switch | VR | Warnet Gaming Cafe",
+    "alamat": "Kec, Jl. Puri Mutiara Raya No.35D, RT.9/RW.11",
+    "kecamatan": "Cilandak",
+    "kelurahan": "Cipete Selatan",
+    "lat": -6.2785961,
+    "lng": 106.811465,
+    "jam": "Buka 24 jam",
+    "telp": "",
+    "status": "open",
+    "tags": [
+      "Warnet"
+    ],
+    "foto": "images/warnet_120.jpg"
+  }
+]

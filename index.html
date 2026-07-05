@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIG Warnet Kota Depok</title>
+
+    <!-- Leaflet CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Remix Icons (modern icon set) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+      <div class="navbar-brand">
+        <div class="brand-icon">
+          <i class="ri-map-pin-2-fill"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">SIG Warnet</span>
+          <span class="brand-subtitle">Kota Depok</span>
+        </div>
+      </div>
+
+      <div class="navbar-actions">
+        <div class="stat-chip">
+          <i class="ri-store-2-line"></i>
+          <span id="total-warnet">12 Warnet</span>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="ri-sun-line" id="themeIcon"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===== MAIN LAYOUT ===== -->
+    <main class="app-layout">
+      <!-- ===== SIDEBAR ===== -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <h2 class="sidebar-title">Daftar Warnet</h2>
+          <div class="search-box">
+            <i class="ri-search-line"></i>
+            <input type="text" placeholder="Cari warnet..." id="searchInput" />
+          </div>
+        </div>
+
+        <div class="warnet-list" id="warnetList">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="legend">
+            <p class="legend-title">Keterangan</p>
+            <div class="legend-item">
+              <span class="legend-dot dot-active"></span>
+              <span>Warnet Aktif</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot dot-inactive"></span>
+              <span>Warnet Tutup</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ===== MAP CONTAINER ===== -->
+      <div class="map-wrapper">
+        <div id="map"></div>
+
+        <!-- Floating map controls -->
+        <div class="map-controls">
+          <button class="map-btn" id="btnZoomIn" title="Zoom In">
+            <i class="ri-add-line"></i>
+          </button>
+          <button class="map-btn" id="btnZoomOut" title="Zoom Out">
+            <i class="ri-subtract-line"></i>
+          </button>
+          <div class="map-btn-divider"></div>
+          <button class="map-btn" id="btnReset" title="Reset View">
+            <i class="ri-focus-3-line"></i>
+          </button>
+        </div>
+
+        <!-- Mobile toggle sidebar button -->
+        <button class="mobile-sidebar-toggle" id="mobileSidebarToggle">
+          <i class="ri-list-check-2"></i>
+          <span>Daftar</span>
+        </button>
+      </div>
+
+      <!-- ===== DETAIL PANEL ===== -->
+      <div class="detail-panel" id="detailPanel">
+        <button class="panel-close" id="panelClose">
+          <i class="ri-close-line"></i>
+        </button>
+
+        <div class="panel-photo-wrapper">
+          <img src="" alt="Foto Warnet" class="panel-photo" id="panelPhoto" />
+          <div class="panel-photo-overlay">
+            <span class="panel-status" id="panelStatus">Buka</span>
+          </div>
+        </div>
+
+        <div class="panel-content">
+          <div class="panel-header">
+            <h2 class="panel-name" id="panelName">-</h2>
+            <div class="panel-kecamatan" id="panelKecamatan">-</div>
+          </div>
+
+          <div class="panel-info-grid">
+            <div class="info-item">
+              <div class="info-icon"><i class="ri-map-pin-line"></i></div>
+              <div class="info-body">
+                <p class="info-label">Alamat</p>
+                <p class="info-value" id="panelAlamat">-</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="ri-crosshair-2-line"></i></div>
+              <div class="info-body">
+                <p class="info-label">Koordinat</p>
+                <p class="info-value mono" id="panelKoordinat">-</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="ri-building-2-line"></i></div>
+              <div class="info-body">
+                <p class="info-label">Kecamatan / Kelurahan</p>
+                <p class="info-value" id="panelWilayah">-</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="ri-time-line"></i></div>
+              <div class="info-body">
+                <p class="info-label">Jam Operasional</p>
+                <p class="info-value" id="panelJam">-</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="ri-phone-line"></i></div>
+              <div class="info-body">
+                <p class="info-label">Nomor Telepon</p>
+                <p class="info-value" id="panelTelp">-</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-tags" id="panelTags"></div>
+
+          <button class="btn-direction">
+            <i class="ri-navigation-line"></i>
+            Petunjuk Arah
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- ===== LOADING OVERLAY ===== -->
+    <div class="loading-overlay" id="loadingOverlay">
+      <div class="loading-spinner">
+        <div class="spinner-ring"></div>
+        <p>Memuat peta...</p>
+      </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
