@@ -291,6 +291,7 @@ body {
   padding: 8px 8px;
   scrollbar-width: thin;
   scrollbar-color: var(--border-strong) transparent;
+  -webkit-overflow-scrolling: touch;
 }
 
 .warnet-list::-webkit-scrollbar {
@@ -444,6 +445,7 @@ body {
   flex-direction: column;
   gap: 4px;
   z-index: 500;
+  transition: var(--transition-slow);
 }
 
 .map-btn {
@@ -473,7 +475,9 @@ body {
   height: 4px;
 }
 
-/* Mobile sidebar toggle */
+/* Mobile sidebar toggle (legacy). Kept in DOM for backwards-compat with
+   existing JS, but not used in the new mobile UX (the bottom sheet is
+   visible by default) — hidden via the mobile media query below. */
 .mobile-sidebar-toggle {
   display: none;
   position: absolute;
@@ -500,6 +504,75 @@ body {
   background: var(--accent);
   color: white;
 }
+
+/* ===== BOTTOM-SHEET GRAB HANDLE (mobile only) ===== */
+.sheet-handle {
+  display: none; /* shown on mobile */
+}
+
+/* ===== BACK BUTTON — mobile detail view ===== */
+.panel-back {
+  display: none; /* shown on mobile, hidden on desktop */
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background: rgba(0, 0, 0, 0.32);
+  border: none;
+  color: white;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  z-index: 10;
+  transition: var(--transition);
+  backdrop-filter: blur(4px);
+}
+
+.panel-back:hover {
+  background: rgba(0, 0, 0, 0.55);
+  transform: scale(1.06);
+}
+
+/* ===== FLOATING "STOP NAVIGASI" BUTTON — mobile fullscreen nav mode ===== */
+.floating-stop-btn {
+  display: none; /* enabled on mobile only, see media query */
+  position: fixed;
+  bottom: 26px;
+  left: 50%;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  background: var(--danger);
+  color: white;
+  border: none;
+  border-radius: var(--radius-full);
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: var(--shadow-lg);
+  z-index: 950;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(16px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.floating-stop-btn i {
+  font-size: 17px;
+}
+
+.floating-stop-btn.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Mobile toggle button */
+
+/* Mobile toggle sidebar button */
 
 /* ===== DETAIL PANEL ===== */
 .detail-panel {
@@ -602,6 +675,7 @@ body {
   padding: 16px;
   scrollbar-width: thin;
   scrollbar-color: var(--border-strong) transparent;
+  -webkit-overflow-scrolling: touch;
 }
 
 .panel-content::-webkit-scrollbar {
@@ -926,61 +1000,159 @@ body {
   }
 }
 
+/* =============================================
+   MOBILE (<=768px) — Google Maps style redesign
+   Bottom sheet UX. Desktop rules above are
+   untouched; everything here is scoped to mobile.
+   ============================================= */
 @media (max-width: 768px) {
   :root {
     --sidebar-w: 100%;
     --panel-w: 100%;
     --navbar-h: 54px;
+    --sheet-h: 43vh; /* bottom sheet occupies ~40-45% of the screen */
   }
 
+  /* Hide search bar on mobile per spec */
+  .search-box {
+    display: none;
+  }
+
+  .sidebar-header {
+    padding: 4px 16px 8px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .sidebar-title {
+    font-size: 13px;
+    margin-bottom: 0;
+  }
+
+  /* Grab handle shown at the top of both sheets */
+  .sheet-handle {
+    display: block;
+    width: 36px;
+    height: 4px;
+    border-radius: var(--radius-full);
+    background: var(--border-strong);
+    margin: 8px auto 4px;
+    flex-shrink: 0;
+  }
+
+  /* ===== BOTTOM SHEET: LIST (default/base state) ===== */
   .sidebar {
     position: absolute;
-    top: 0;
     left: 0;
-    height: 65%;
-    bottom: auto;
-    transform: translateY(100vh);
+    right: 0;
+    top: auto;
+    bottom: 0;
+    height: var(--sheet-h);
+    transform: translateY(0);
     border-right: none;
     border-top: 1px solid var(--border);
     border-radius: var(--radius-xl) var(--radius-xl) 0 0;
-    bottom: 0;
-    top: auto;
     box-shadow: var(--shadow-panel);
+    z-index: 400;
+    transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
-  .sidebar.mobile-open {
-    transform: translateY(0);
-  }
-
+  /* Legacy mobile FAB toggle no longer needed — the sheet is always visible */
   .mobile-sidebar-toggle {
-    display: flex;
+    display: none !important;
   }
 
+  /* ===== BOTTOM SHEET: DETAIL VIEW (overlays the list sheet) ===== */
   .detail-panel {
     position: absolute;
-    top: 0;
     left: 0;
     right: 0;
+    top: auto;
     bottom: 0;
     width: 100%;
+    height: var(--sheet-h);
     transform: translateY(100%);
+    opacity: 1;
     border-left: none;
     border-top: 1px solid var(--border);
     border-radius: var(--radius-xl) var(--radius-xl) 0 0;
     box-shadow: var(--shadow-panel);
+    z-index: 410;
+    transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
   .detail-panel.open {
     transform: translateY(0);
   }
 
-  .panel-photo-wrapper {
-    height: 160px;
+  /* Detail view: back button replaces the X close button on mobile */
+  .panel-close {
+    display: none;
   }
 
+  .panel-back {
+    display: flex;
+  }
+
+  .panel-photo-wrapper {
+    height: 100px;
+  }
+
+  .panel-content {
+    padding: 8px 16px 16px;
+  }
+
+  .panel-name {
+    font-size: 16px;
+  }
+
+  .panel-info-grid {
+    gap: 2px;
+    margin-bottom: 10px;
+  }
+
+  .info-item {
+    padding: 8px;
+  }
+
+  /* Floating zoom/reset controls float just above the bottom sheet */
   .map-controls {
-    right: 10px;
-    bottom: 80px;
+    right: 12px;
+    bottom: calc(var(--sheet-h) + 14px);
+  }
+
+  /* Floating "Stop Navigasi" button is a mobile-only affordance */
+  .floating-stop-btn {
+    display: flex;
+  }
+
+  /* =============================================
+     FULLSCREEN NAVIGATION MODE
+     Triggered by body.is-navigating (added/removed
+     by the additive mobile UX script when the
+     existing isNavigating flag toggles).
+     ============================================= */
+  body.is-navigating .sidebar,
+  body.is-navigating .detail-panel {
+    transform: translateY(100%);
+  }
+
+  body.is-navigating .map-controls,
+  body.is-navigating .mobile-sidebar-toggle {
+    display: none !important;
+  }
+
+  /* Compact route instruction card, only visible element besides the map */
+  body.is-navigating .leaflet-routing-container {
+    position: absolute !important;
+    top: 12px !important;
+    left: 12px !important;
+    right: 12px !important;
+    width: auto !important;
+    max-height: 30vh;
+    overflow-y: auto;
+    border-radius: var(--radius-lg) !important;
+    box-shadow: var(--shadow-lg) !important;
+    z-index: 600;
   }
 }
 

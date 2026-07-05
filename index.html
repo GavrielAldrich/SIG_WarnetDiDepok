@@ -59,8 +59,11 @@
 
     <!-- ===== MAIN LAYOUT ===== -->
     <main class="app-layout">
-      <!-- ===== SIDEBAR ===== -->
+      <!-- ===== SIDEBAR (desktop: side list / mobile: bottom-sheet list) ===== -->
       <aside class="sidebar" id="sidebar">
+        <!-- Grabber handle, mobile bottom-sheet only -->
+        <div class="sheet-handle" aria-hidden="true"></div>
+
         <div class="sidebar-header">
           <h2 class="sidebar-title">Daftar Warnet</h2>
           <div class="search-box">
@@ -106,15 +109,31 @@
           </button>
         </div>
 
-        <!-- Mobile toggle sidebar button -->
+        <!-- Mobile toggle sidebar button (legacy - kept in DOM, hidden on
+             mobile now that the bottom sheet is always visible by default) -->
         <button class="mobile-sidebar-toggle" id="mobileSidebarToggle">
           <i class="ri-list-check-2"></i>
           <span>Daftar</span>
         </button>
+
+        <!-- Floating "Stop Navigasi" button — mobile fullscreen nav mode only -->
+        <button class="floating-stop-btn" id="floatingStopBtn" type="button">
+          <i class="ri-close-line"></i>
+          <span>Stop Navigasi</span>
+        </button>
       </div>
 
-      <!-- ===== DETAIL PANEL ===== -->
+      <!-- ===== DETAIL PANEL (desktop: right side panel / mobile: bottom-sheet detail view) ===== -->
       <div class="detail-panel" id="detailPanel">
+        <!-- Grabber handle, mobile bottom-sheet only -->
+        <div class="sheet-handle" aria-hidden="true"></div>
+
+        <!-- Back button — mobile only: returns to the list, preserving scroll -->
+        <button class="panel-back" id="panelBack" aria-label="Kembali ke daftar">
+          <i class="ri-arrow-left-line"></i>
+        </button>
+
+        <!-- Close (X) button — desktop only -->
         <button class="panel-close" id="panelClose">
           <i class="ri-close-line"></i>
         </button>
