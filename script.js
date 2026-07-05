@@ -26,6 +26,7 @@ let depokLayer;
 let isSidebarOpen = false;
 let currentWarnet = null; // <-- tambahan baru
 let routingControl = null;
+let isNavigating = false;
 
 // Pusat Kota Depok
 const DEPOK_CENTER = [-6.39, 106.82];
@@ -104,6 +105,12 @@ function locateUser() {
    NAVIGASI / PETUNJUK ARAH
    ============================================= */
 function navigateToWarnet(warnet) {
+  // Kalau lagi navigasi, tombol berfungsi sebagai "Stop"
+  if (isNavigating) {
+    stopNavigation();
+    return;
+  }
+
   if (!warnet || warnet.lat == null || warnet.lng == null) {
     alert("Koordinat warnet tidak tersedia.");
     return;
@@ -118,7 +125,6 @@ function navigateToWarnet(warnet) {
 
   const userPos = userMarker.getLatLng();
 
-  // Hapus rute lama sebelum gambar rute baru
   if (routingControl) {
     map.removeControl(routingControl);
   }
@@ -134,12 +140,53 @@ function navigateToWarnet(warnet) {
     fitSelectedRoutes: true,
     show: true,
     createMarker: function () {
-      return null; // <-- tambahan ini yang matiin marker default LRM
+      return null;
     },
     lineOptions: {
       styles: [{ color: "#3b6cf4", weight: 5, opacity: 0.8 }],
     },
   }).addTo(map);
+
+  isNavigating = true;
+  hideOtherMarkers(warnet.id);
+  updateDirectionButton(true);
+}
+
+function stopNavigation() {
+  if (routingControl) {
+    map.removeControl(routingControl);
+    routingControl = null;
+  }
+  isNavigating = false;
+  showAllMarkers();
+  updateDirectionButton(false);
+}
+
+function hideOtherMarkers(exceptId) {
+  Object.entries(markers).forEach(([id, marker]) => {
+    if (Number(id) !== exceptId) {
+      map.removeLayer(marker);
+    }
+  });
+}
+
+function showAllMarkers() {
+  Object.values(markers).forEach((marker) => {
+    if (!map.hasLayer(marker)) {
+      marker.addTo(map);
+    }
+  });
+}
+
+function updateDirectionButton(navigating) {
+  const btn = document.querySelector(".btn-direction");
+  if (navigating) {
+    btn.innerHTML = `<i class="ri-close-line"></i> Stop Navigasi`;
+    btn.classList.add("btn-direction-stop");
+  } else {
+    btn.innerHTML = `<i class="ri-navigation-line"></i> Petunjuk Arah`;
+    btn.classList.remove("btn-direction-stop");
+  }
 }
 
 document.querySelector(".btn-direction").addEventListener("click", () => {
@@ -215,6 +262,10 @@ function addWarnetMarkers() {
 function selectWarnet(id) {
   const warnet = WARNET_DATA.find((w) => w.id === id);
   if (!warnet) return;
+
+  if (isNavigating) {
+    stopNavigation();
+  }
 
   // Deactivate previous
   if (activeMarkerId && activeMarkerId !== id) {
@@ -307,6 +358,10 @@ function openDetailPanel(warnet) {
 function closeDetailPanel() {
   const panel = document.getElementById("detailPanel");
   panel.classList.remove("open");
+
+  if (isNavigating) {
+    stopNavigation();
+  }
 
   // Deactivate marker
   if (activeMarkerId) {

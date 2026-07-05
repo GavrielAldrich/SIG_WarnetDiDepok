@@ -753,6 +753,15 @@ body {
   box-shadow: 0 4px 14px var(--accent-glow);
 }
 
+.btn-direction-stop {
+  background: var(--danger);
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.3);
+}
+
+.btn-direction-stop:hover {
+  background: #dc2626;
+}
+
 .btn-direction:hover {
   background: var(--accent-dark);
   transform: translateY(-1px);
